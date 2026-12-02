@@ -554,3 +554,5 @@ tr.sel-row th, tr.sel-row td { background: var(--card-2); }
 .sheet .map-legend { margin-top: 6px; gap: 4px; }
 @media (max-width: 760px) { .cmap { grid-template-columns: 1fr; } .cmap-b { max-width: 420px; } }
 .slide .tbl.compact thead th, .sheet .tbl.compact thead th { white-space: normal; }
+.card .tbl.compact th, .card .tbl.compact td { padding: 9px 10px; }
+.card .tbl.compact tbody th { min-width: 0; }

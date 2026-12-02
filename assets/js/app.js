@@ -609,7 +609,7 @@
     rows.push({ m: 'Occupancy', a0: F.pct(ta.occB), a1: F.pct(ta.occ), c0: F.pct(tc.occB), c1: F.pct(tc.occ) });
     const g = r.sc.type === 'comm' ? 'Here' : 'Ads';
     card(h, 'Before and after, side by side', `Per 100 units a month · "${g}" = ${r.sc.type === 'comm' ? esc(r.sc.label) : 'advertised communities'}, "No ads" = comparison group · before = Jan–May, after = ${esc(r.label)}`, '<div class="t"></div>', o);
-    C.table(h.querySelector('.t'), { noSort: true, compact: !!(o.bare || o.print), rows, columns: [
+    C.table(h.querySelector('.t'), { noSort: true, compact: true, rows, columns: [
       { key: 'm', label: 'Measure' }, { key: 'a0', label: `${g} before`, num: 1 }, { key: 'a1', label: `${g} after`, num: 1 },
       { key: 'c0', label: 'No ads before', num: 1 }, { key: 'c1', label: 'No ads after', num: 1 }] });
   };
@@ -650,7 +650,7 @@
       ${blk('boards', 'span-12')}</div>`,
     results: () => div('kpisLift', 'kpi-host') + `<div class="grid">
       ${blk('occTrend', 'span-12')}
-      ${blk('moveTrend', 'span-7')}${blk('beforeAfter', 'span-5')}
+      ${blk('moveTrend', 'span-6')}${blk('beforeAfter', 'span-6')}
       ${blk('regionLift', 'span-12')}</div>`,
   };
 
