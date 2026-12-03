@@ -10,10 +10,10 @@ const CONFIGS0 = [
   { name: 'phone-dark', w: 390, h: 844, scheme: 'dark' }];
 const CONFIGS = ONLY ? CONFIGS0.filter(c => ONLY.includes(c.name)) : CONFIGS0;
 const PAGES = [];
-const SCOPES = (process.env.SCOPES || 'all,r-west,c-yorkshire-of-edina,c-polar-ridge').split(',');
+const SCOPES = (process.env.SCOPES || 'all,r-west,c-yorkshire-of-edina,c-polar-ridge,r-wi').split(',');
 const PERIODS = (process.env.PERIODS || 'all,l30').split(',');
-for (const l of SCOPES) for (const p of PERIODS) for (const t of ['overview', 'communities', 'channels', 'results']) PAGES.push(`v=dashboard&t=${t}&l=${l}&p=${p}`);
-for (const l of SCOPES) for (let s = 1; s <= 12; s++) PAGES.push(`v=slides&s=${s}&l=${l}&p=all`);
+for (const l of SCOPES) for (const p of PERIODS) for (const t of ['overview', 'communities', 'channels']) PAGES.push(`v=dashboard&t=${t}&l=${l}&p=${p}`);
+for (const l of SCOPES) for (let s = 1; s <= 10; s++) PAGES.push(`v=slides&s=${s}&l=${l}&p=all`);
 for (const l of SCOPES) PAGES.push(`v=report&l=${l}&p=all`);
 PAGES.push('v=data&l=all&p=all', 'v=data&l=c-polar-ridge&p=l7', 'v=report&l=all&p=l7');
 const probe = () => {

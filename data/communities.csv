@@ -1,53 +1,53 @@
-community_id,community,address,city,state,zip,region,latitude,longitude,website,type,units_sample,group,monthly_ad_budget_usd,billboard_operator,billboard_location,billboard_city,billboard_miles_away
-all-saints,All Saints,1880 Independence Drive,Shakopee,MN,55379,West Metro,44.7687229,-93.4860156,allsaintsseniorliving.com,Senior living,73,Advertised,2500,,,,
-arbor-oaks,Arbor Oaks,1640 155th Lane Northwest,Andover,MN,55304,North Metro,45.2530131,-93.3075304,arboroakseniorlivingmn.com,Senior living,107,Advertised,2500,,,,
-bel-rae,Bel Rae,2330 Mounds View Blvd,Mounds View,MN,55112,North Metro,45.0992347,-93.2003482,belraeseniorliving.com,Senior living,128,Advertised,2500,Clear Channel Outdoor,Southbound 35W at Co Rd. H ramp,"Mounds View, MN",0.5
-birchwood-arbors,Birchwood Arbors,604 NE First Street,Forest Lake,MN,55025,East & South Metro,45.2862995,-92.9826501,birchwoodseniorliving.com,Senior living,82,Advertised,2500,Apparatix,NE corner of I35 & 11th Av.,"Forest Lake, MN",1.7
-bluffview-estates,Bluffview Estates,825 Menard Road,Winona,MN,55987,Greater Minnesota,44.0321189,-91.6206392,estatesatbluffview.com,Senior living,103,Advertised,2500,,,,
-boden-apple-valley,Boden Apple Valley,5399 155th St. West,Apple Valley,MN,55124,East & South Metro,44.725183,-93.1748242,bodenseniorliving.com,Senior living,69,Advertised,2500,,,,
-boden-coon-rapids,Boden Coon Rapids,11372 Robinson Drive NW,Coon Rapids,MN,55433,North Metro,45.1775195,-93.3111342,bodencoonrapids.com,Senior living,150,Advertised,2500,Clear Channel Outdoor,610/10 northbound west of Hwy 65,"Blaine, MN",4.6
-boden-maplewood,Boden Maplewood,1700 Beam Ave,Maplewood,MN,55109,East & South Metro,45.0272151,-93.0282603,bodenmaplewood.com,Senior living,96,Advertised,2500,Clear Channel Outdoor,NW corner of Hwy 36 & White Bear Ave.,"Maplewood, MN",1.1
-boulder-ponds,Boulder Ponds,192 Jade Trail N,Lake Elmo,MN,55042,East & South Metro,44.9519195,-92.9226226,boulderpondsseniorliving.com,Senior living,135,Advertised,2500,Clear Channel Outdoor,I94 westbound just east of Century Ave.,"Maplewood, MN",2.8
-cardigan-ridge,Cardigan Ridge,3300 Rice St,Shoreview,MN,55126,North Metro,45.0413231,-93.1055771,cardiganridge.com,Senior living,117,Advertised,2500,Outfront Media US,Eastbound on 694 @ Rice Street,"Vadnais Hts, MN",0.1
-cardinal-view-senior-living,Cardinal View Senior Living,3820 Tibeca Drive,Middleton,WI,53562,Wisconsin,43.1155994,-89.5133,cardinalviewseniorliving.com,Senior living,113,Advertised,2500,,,,
-carver-ridge,Carver Ridge,920 6th Street West,Carver,MN,55315,West Metro,44.7605,-93.6385,carverridgeseniorliving.com,Senior living,103,Advertised,2500,,,,
-cedar-creek,Cedar Creek,19131 Taylor ST NE,East Bethel,MN,55011,Outer Metro,45.3167,-93.2456,cedarcreekseniorliving.com,Senior living,109,Comparison (no ads),0,,,,
-chaska-heights,Chaska Heights,3120 North Chestnut Street,Chaska,MN,55318,West Metro,44.8351,-93.6034,chaskaheights.com,Senior living,101,Advertised,2500,,,,
-eagle-point,Eagle Point,995 East John Street,Appleton,WI,54911,Wisconsin,44.2601,-88.3917,eaglepointseniorliving.com,Senior living,102,Advertised,2500,,,,
-elk-river,Elk River,11124 183rd Cir NW,Elk River,MN,55330,Outer Metro,45.3037,-93.551,elkriverseniorliving.com,Senior living,101,Advertised,2500,Apparatix,Southbound 169 north of Hwy 10,"Elk River, MN",0.3
-fairway-pines,Fairway Pines,606 Main Street North,Sauk Centre,MN,56378,Greater Minnesota,45.7488,-94.9522,fairwaypinesseniorliving.com,Senior living,120,Advertised,2500,,,,
-fremont,Fremont,26369 2nd Street East,Zimmerman,MN,55398,Outer Metro,45.4475,-93.587,fremontvillageseniorliving.com,Senior living,120,Advertised,2500,IBOUSA,Southbound 169 south of co Rd. 4,"Zimmerman, MN",0.8
-gable-pines,Gable Pines,1260 County Road E E,Saint Paul,MN,55110,North Metro,45.0496,-93.0474,gablepines.com,Senior living,128,Advertised,2500,IBOUSA,Northbound 35E between 694 & Co. Rd. E,"Vadnais Heights, MN",0.7
-grand-35-apartments,Grand 35 Apartments,14545 Grand Avenue,Burnsville,MN,55306,East & South Metro,44.7397,-93.2806,grand35apartments.com,55+ apartments,162,Advertised,2500,Clear Channel Outdoor,Southbound 35W North of Hwy 13,"Burnsville, MN",2.7
-hamilton-house,Hamilton House,W76 N629 Wauwatosa Road,Cedarburg,WI,53012,Wisconsin,43.2979,-88.0044,hamiltonhouseseniorliving.com,Senior living,98,Advertised,2500,,,,
-harrison-bay,Harrison Bay,1861 Commerce Blvd,Mound,MN,55364,West Metro,44.945,-93.6672,harrisonbayseniorliving.com,Senior living,78,Comparison (no ads),0,,,,
-heritage-pointe,Heritage Pointe,207 North 4th Street,Marshall,MN,56258,Greater Minnesota,44.4514,-95.7892,heritagepointemn.com,Senior living,74,Advertised,2500,,,,
-highland,Highland,1012 3rd Avenue Northeast,Little Falls,MN,56345,Greater Minnesota,45.9772,-94.347,highlandseniorliving.com,Senior living,104,Comparison (no ads),0,,,,
-kettle-park,Kettle Park,2600 Jackson Street,Stoughton,WI,53589,Wisconsin,42.9213,-89.2535,kettleparkseniorliving.com,Senior living,104,Comparison (no ads),0,,,,
-landmark-of-fridley,Landmark of Fridley,6490 Central Avenue Northeast,Fridley,MN,55432,North Metro,45.0856,-93.2388,landmarkoffridley.com,Senior living,114,Comparison (no ads),0,,,,
-legacy-of-delano,Legacy of Delano,1350 St. Peter Avenue East,Delano,MN,55328,Outer Metro,45.0387,-93.7696,legacyofdelano.com,Senior living,73,Advertised,2500,,,,
-legacy-of-farmington,Legacy of Farmington,22300 Denmark Avenue,Farmington,MN,55024,East & South Metro,44.6279,-93.1561,thelegacyoffarmington.com,Senior living,93,Advertised,2500,,,,
-legacy-of-st-michael,Legacy of St. Michael,4400 Lange Avenue Northeast,St. Michael,MN,55376,Outer Metro,45.2156,-93.6503,legacyofstmichael.com,Senior living,103,Advertised,2500,Outfront Media US,Eastbound ramp onto I94 @ Hwy 19,"Albertville, MN",1.7
-minnehaha,Minnehaha,3733 23rd Avenue South,Minneapolis,MN,55407,West Metro,44.9346,-93.2387,minnehahaseniorliving.com,Senior living,93,Advertised,2500,Clear Channel Outdoor,Northbound 35W at Lake Street,"Minneapolis, MN",2.0
-norbella-centerville,NorBella Centerville,2025 Michaud Way,Centerville,MN,55038,North Metro,45.1663,-93.0366,norbellaseniorliving.com/centerville-mn,Senior living,96,Advertised,2500,Outfront Media US,Digital board,"Columbus, MN",3.2
-norbella-champlin,NorBella Champlin,8700 Emery Parkway N,Champlin,MN,55316,North Metro,45.1682,-93.3904,norbellaseniorliving.com/champlin-mn,Senior living,98,Advertised,2500,,,,
-norbella-prior-lake,NorBella Prior Lake,4285 Fountain Hills Drive,Prior Lake,MN,55372,West Metro,44.7436,-93.4334,norbellaseniorliving.com/prior-lake-mn,Senior living,138,Advertised,2500,,,,
-norbella-rogers,NorBella Rogers,21900 S Diamond Lake Rd,Rogers,MN,55374,Outer Metro,45.2001,-93.558,norbellaseniorliving.com/rogers-mn,Senior living,95,Advertised,2500,Outfront Media US,I94 north of Hwy 101,"Rogers, MN",0.4
-norbella-savage,NorBella Savage,14275 Joppa Ave S,Savage,MN,55378,West Metro,44.7451,-93.3326,norbellaseniorliving.com/savage-mn,Senior living,120,Advertised,2500,Clear Channel Outdoor,Southbound 35W North of Hwy 13,"Burnsville, MN",3.1
-park-gardens-of-fergus-falls,Park Gardens of Fergus Falls,215 East Skogmo Boulevard,Fergus Falls,MN,56537,Greater Minnesota,46.3042,-96.0729,parkgardensfergusfalls.com,Senior living,119,Advertised,2500,,,,
-platinum-55,Platinum 55,1750 Highway 96 West,Arden Hills,MN,55112,North Metro,45.0791,-93.1726,platinum-55.com,55+ apartments,177,Advertised,2500,Clear Channel Outdoor,Eastbound 694 @ 35W south ramp,"New Brighton, MN",1.2
-polar-ridge,Polar Ridge,2365 Helen Street North,North St. Paul,MN,55109,East & South Metro,45.0126,-92.9952,polarridgeseniorliving.com,Senior living,106,Comparison (no ads),0,,,,
-prairie-bluffs,Prairie Bluffs,10300 Hennepin Town Rd,Eden Prairie,MN,55347,West Metro,44.8177,-93.4004,prairiebluffsseniorliving.com,Senior living,105,Advertised,2500,,,,
-providence-place,Providence Place,3720 23rd Avenue South,Minneapolis,MN,55407,West Metro,44.9355,-93.2394,provplace.com,Senior living,131,Advertised,2500,Clear Channel Outdoor,Northbound 35W at Lake Street,"Minneapolis, MN",1.9
-reena-senior-living,Reena Senior Living,737 Reena Avenue,Fort Atkinson,WI,53538,Wisconsin,42.9409,-88.8643,reenaseniorliving.com,Senior living,113,Advertised,2500,,,,
-rosemount-senior-living,Rosemount Senior Living,14344 Cameo Ave,Rosemount,MN,55068,East & South Metro,44.7414,-93.1277,therosemount.com,Senior living,90,Advertised,2500,,,,
-round-lake,Round Lake,1740 Parkshore Drive,Arden Hills,MN,55112,North Metro,45.0677,-93.1706,roundlakeseniorliving.com,Senior living,87,Advertised,2500,Clear Channel Outdoor,Eastbound 694 @ 35W south ramp,"New Brighton, MN",1.0
-sterling-pointe,Sterling Pointe,1250 Northland Drive,Princeton,MN,55371,Outer Metro,45.56,-93.5922,sterlingpointeseniorliving.com,Senior living,107,Advertised,2500,IBOUSA,Northbound Hwy 169 south of 95,"Princeton, MN",1.0
-sugar-loaf,Sugar Loaf,765 Menard Road,Winona,MN,55987,Greater Minnesota,44.0344,-91.6209,sugarloafseniorliving.com,Senior living,109,Advertised,2500,,,,
-the-crossings-of-willmar,The Crossings of Willmar,2101 9th Street SE,Willmar,MN,56201,Greater Minnesota,45.1012,-95.0317,thecrossingsofwillmar.com,Senior living,92,Advertised,2500,,,,
-trails-of-orono,Trails of Orono,875 Wayzata Boulevard West,Orono,MN,55391,West Metro,44.9801,-93.5466,trailsoforono.com,Senior living,58,Advertised,2500,Clear Channel Outdoor,Northbound 494 @ Hwy 55,"Plymouth, MN",4.7
-urbana-place,Urbana Place,5601 94th Avenue North,Brooklyn Park,MN,55443,North Metro,45.1246,-93.3527,urbanaplaceseniorliving.com,Senior living,62,Advertised,2500,,,,
-valora-of-orono,Valora of Orono,2635 Kelley Parkway,Orono,MN,55356,West Metro,44.9899,-93.5904,valoraoforono.com,Senior living,123,Advertised,2500,,,,
-valora-of-st-anthony,Valora of St. Anthony,2540 Kenzie Terrace,St. Anthony,MN,55418,North Metro,45.0143,-93.2233,valoraofstanthony.com,Senior living,71,Advertised,2500,Clear Channel Outdoor,35W northbound at Stinson,"Minneapolis, MN",1.0
-woodbury,Woodbury,7012 Lake Road,Woodbury,MN,55125,East & South Metro,44.9071,-92.9631,woodburyseniorliving.com,Senior living,108,Advertised,2500,Clear Channel Outdoor,Southbound 494 south of Century Ave. & Lake St.,"Maplewood, MN",1.1
-yorkshire-of-edina,Yorkshire of Edina,7141 York Avenue South,Edina,MN,55435,West Metro,44.8733,-93.3209,yorkshireofedina.com,Senior living,112,Advertised,2500,Outfront Media US,Hwy 77 Northbound at Cargo Rd.,"Richfield, MN",3.7
+community_id,community,address,city,state,zip,region,latitude,longitude,website,type,units_sample,monthly_sample_ad_budget_usd,billboard_operator,billboard_location,billboard_city,billboard_miles_away
+all-saints,All Saints,1880 Independence Drive,Shakopee,MN,55379,West Metro,44.7687229,-93.4860156,allsaintsseniorliving.com,Senior living,105,10000,,,,
+arbor-oaks,Arbor Oaks,1640 155th Lane Northwest,Andover,MN,55304,North Metro,45.2530131,-93.3075304,arboroakseniorlivingmn.com,Senior living,111,10000,,,,
+bel-rae,Bel Rae,2330 Mounds View Blvd,Mounds View,MN,55112,North Metro,45.0992347,-93.2003482,belraeseniorliving.com,Senior living,111,10000,Clear Channel Outdoor,Southbound 35W at Co Rd. H ramp,"Mounds View, MN",0.5
+birchwood-arbors,Birchwood Arbors,604 NE First Street,Forest Lake,MN,55025,East & South Metro,45.2862995,-92.9826501,birchwoodseniorliving.com,Senior living,61,10000,Apparatix,NE corner of I35 & 11th Av.,"Forest Lake, MN",1.7
+bluffview-estates,Bluffview Estates,825 Menard Road,Winona,MN,55987,Greater Minnesota,44.0321189,-91.6206392,estatesatbluffview.com,Senior living,123,10000,,,,
+boden-apple-valley,Boden Apple Valley,5399 155th St. West,Apple Valley,MN,55124,East & South Metro,44.725183,-93.1748242,bodenseniorliving.com,Senior living,69,10000,,,,
+boden-coon-rapids,Boden Coon Rapids,11372 Robinson Drive NW,Coon Rapids,MN,55433,North Metro,45.1775195,-93.3111342,bodencoonrapids.com,Senior living,119,10000,Clear Channel Outdoor,610/10 northbound west of Hwy 65,"Blaine, MN",4.6
+boden-maplewood,Boden Maplewood,1700 Beam Ave,Maplewood,MN,55109,East & South Metro,45.0272151,-93.0282603,bodenmaplewood.com,Senior living,110,10000,Clear Channel Outdoor,NW corner of Hwy 36 & White Bear Ave.,"Maplewood, MN",1.1
+boulder-ponds,Boulder Ponds,192 Jade Trail N,Lake Elmo,MN,55042,East & South Metro,44.9519195,-92.9226226,boulderpondsseniorliving.com,Senior living,123,10000,Clear Channel Outdoor,I94 westbound just east of Century Ave.,"Maplewood, MN",2.8
+cardigan-ridge,Cardigan Ridge,3300 Rice St,Shoreview,MN,55126,North Metro,45.0413231,-93.1055771,cardiganridge.com,Senior living,101,10000,Outfront Media US,Eastbound on 694 @ Rice Street,"Vadnais Hts, MN",0.1
+cardinal-view-senior-living,Cardinal View Senior Living,3820 Tibeca Drive,Middleton,WI,53562,Wisconsin,43.1155994,-89.5133,cardinalviewseniorliving.com,Senior living,66,10000,,,,
+carver-ridge,Carver Ridge,920 6th Street West,Carver,MN,55315,West Metro,44.7605,-93.6385,carverridgeseniorliving.com,Senior living,95,10000,,,,
+cedar-creek,Cedar Creek,19131 Taylor ST NE,East Bethel,MN,55011,Outer Metro,45.3167,-93.2456,cedarcreekseniorliving.com,Senior living,88,10000,,,,
+chaska-heights,Chaska Heights,3120 North Chestnut Street,Chaska,MN,55318,West Metro,44.8351,-93.6034,chaskaheights.com,Senior living,96,10000,,,,
+eagle-point,Eagle Point,995 East John Street,Appleton,WI,54911,Wisconsin,44.2601,-88.3917,eaglepointseniorliving.com,Senior living,100,10000,,,,
+elk-river,Elk River,11124 183rd Cir NW,Elk River,MN,55330,Outer Metro,45.3037,-93.551,elkriverseniorliving.com,Senior living,104,10000,Apparatix,Southbound 169 north of Hwy 10,"Elk River, MN",0.3
+fairway-pines,Fairway Pines,606 Main Street North,Sauk Centre,MN,56378,Greater Minnesota,45.7488,-94.9522,fairwaypinesseniorliving.com,Senior living,66,10000,,,,
+fremont,Fremont,26369 2nd Street East,Zimmerman,MN,55398,Outer Metro,45.4475,-93.587,fremontvillageseniorliving.com,Senior living,78,10000,IBOUSA,Southbound 169 south of co Rd. 4,"Zimmerman, MN",0.8
+gable-pines,Gable Pines,1260 County Road E E,Saint Paul,MN,55110,North Metro,45.0496,-93.0474,gablepines.com,Senior living,105,10000,IBOUSA,Northbound 35E between 694 & Co. Rd. E,"Vadnais Heights, MN",0.7
+grand-35-apartments,Grand 35 Apartments,14545 Grand Avenue,Burnsville,MN,55306,East & South Metro,44.7397,-93.2806,grand35apartments.com,55+ apartments,161,10000,Clear Channel Outdoor,Southbound 35W North of Hwy 13,"Burnsville, MN",2.7
+hamilton-house,Hamilton House,W76 N629 Wauwatosa Road,Cedarburg,WI,53012,Wisconsin,43.2979,-88.0044,hamiltonhouseseniorliving.com,Senior living,100,10000,,,,
+harrison-bay,Harrison Bay,1861 Commerce Blvd,Mound,MN,55364,West Metro,44.945,-93.6672,harrisonbayseniorliving.com,Senior living,116,10000,Lamar,Southeast corner of Hwy 7 & Main St.,"St. Bonifacius, MN",4.9
+heritage-pointe,Heritage Pointe,207 North 4th Street,Marshall,MN,56258,Greater Minnesota,44.4514,-95.7892,heritagepointemn.com,Senior living,75,10000,,,,
+highland,Highland,1012 3rd Avenue Northeast,Little Falls,MN,56345,Greater Minnesota,45.9772,-94.347,highlandseniorliving.com,Senior living,101,10000,,,,
+kettle-park,Kettle Park,2600 Jackson Street,Stoughton,WI,53589,Wisconsin,42.9213,-89.2535,kettleparkseniorliving.com,Senior living,114,10000,,,,
+landmark-of-fridley,Landmark of Fridley,6490 Central Avenue Northeast,Fridley,MN,55432,North Metro,45.0856,-93.2388,landmarkoffridley.com,Senior living,85,10000,Blip Billboards,Between E. River & University Southside of 694,"Fridley, MN",2.1
+legacy-of-delano,Legacy of Delano,1350 St. Peter Avenue East,Delano,MN,55328,Outer Metro,45.0387,-93.7696,legacyofdelano.com,Senior living,99,10000,,,,
+legacy-of-farmington,Legacy of Farmington,22300 Denmark Avenue,Farmington,MN,55024,East & South Metro,44.6279,-93.1561,thelegacyoffarmington.com,Senior living,114,10000,,,,
+legacy-of-st-michael,Legacy of St. Michael,4400 Lange Avenue Northeast,St. Michael,MN,55376,Outer Metro,45.2156,-93.6503,legacyofstmichael.com,Senior living,78,10000,Outfront Media US,Eastbound ramp onto I94 @ Hwy 19,"Albertville, MN",1.7
+minnehaha,Minnehaha,3733 23rd Avenue South,Minneapolis,MN,55407,West Metro,44.9346,-93.2387,minnehahaseniorliving.com,Senior living,87,10000,Clear Channel Outdoor,Northbound 35W at Lake Street,"Minneapolis, MN",2.0
+norbella-centerville,NorBella Centerville,2025 Michaud Way,Centerville,MN,55038,North Metro,45.1663,-93.0366,norbellaseniorliving.com/centerville-mn,Senior living,124,10000,Outfront Media US,Digital board,"Columbus, MN",3.2
+norbella-champlin,NorBella Champlin,8700 Emery Parkway N,Champlin,MN,55316,North Metro,45.1682,-93.3904,norbellaseniorliving.com/champlin-mn,Senior living,73,10000,,,,
+norbella-prior-lake,NorBella Prior Lake,4285 Fountain Hills Drive,Prior Lake,MN,55372,West Metro,44.7436,-93.4334,norbellaseniorliving.com/prior-lake-mn,Senior living,84,10000,,,,
+norbella-rogers,NorBella Rogers,21900 S Diamond Lake Rd,Rogers,MN,55374,Outer Metro,45.2001,-93.558,norbellaseniorliving.com/rogers-mn,Senior living,123,10000,Outfront Media US,I94 north of Hwy 101,"Rogers, MN",0.4
+norbella-savage,NorBella Savage,14275 Joppa Ave S,Savage,MN,55378,West Metro,44.7451,-93.3326,norbellaseniorliving.com/savage-mn,Senior living,139,10000,Clear Channel Outdoor,Southbound 35W North of Hwy 13,"Burnsville, MN",3.1
+park-gardens-of-fergus-falls,Park Gardens of Fergus Falls,215 East Skogmo Boulevard,Fergus Falls,MN,56537,Greater Minnesota,46.3042,-96.0729,parkgardensfergusfalls.com,Senior living,82,10000,,,,
+platinum-55,Platinum 55,1750 Highway 96 West,Arden Hills,MN,55112,North Metro,45.0791,-93.1726,platinum-55.com,55+ apartments,177,10000,Clear Channel Outdoor,Eastbound 694 @ 35W south ramp,"New Brighton, MN",1.2
+polar-ridge,Polar Ridge,2365 Helen Street North,North St. Paul,MN,55109,East & South Metro,45.0126,-92.9952,polarridgeseniorliving.com,Senior living,94,10000,Clear Channel Outdoor,NW corner of Hwy 36 & White Bear Ave.,"Maplewood, MN",1.5
+prairie-bluffs,Prairie Bluffs,10300 Hennepin Town Rd,Eden Prairie,MN,55347,West Metro,44.8177,-93.4004,prairiebluffsseniorliving.com,Senior living,120,10000,,,,
+providence-place,Providence Place,3720 23rd Avenue South,Minneapolis,MN,55407,West Metro,44.9355,-93.2394,provplace.com,Senior living,132,10000,Clear Channel Outdoor,Northbound 35W at Lake Street,"Minneapolis, MN",1.9
+reena-senior-living,Reena Senior Living,737 Reena Avenue,Fort Atkinson,WI,53538,Wisconsin,42.9409,-88.8643,reenaseniorliving.com,Senior living,93,10000,,,,
+rosemount-senior-living,Rosemount Senior Living,14344 Cameo Ave,Rosemount,MN,55068,East & South Metro,44.7414,-93.1277,therosemount.com,Senior living,88,10000,,,,
+round-lake,Round Lake,1740 Parkshore Drive,Arden Hills,MN,55112,North Metro,45.0677,-93.1706,roundlakeseniorliving.com,Senior living,81,10000,Clear Channel Outdoor,Eastbound 694 @ 35W south ramp,"New Brighton, MN",1.0
+sterling-pointe,Sterling Pointe,1250 Northland Drive,Princeton,MN,55371,Outer Metro,45.56,-93.5922,sterlingpointeseniorliving.com,Senior living,112,10000,IBOUSA,Northbound Hwy 169 south of 95,"Princeton, MN",1.0
+sugar-loaf,Sugar Loaf,765 Menard Road,Winona,MN,55987,Greater Minnesota,44.0344,-91.6209,sugarloafseniorliving.com,Senior living,109,10000,,,,
+the-crossings-of-willmar,The Crossings of Willmar,2101 9th Street SE,Willmar,MN,56201,Greater Minnesota,45.1012,-95.0317,thecrossingsofwillmar.com,Senior living,58,10000,,,,
+trails-of-orono,Trails of Orono,875 Wayzata Boulevard West,Orono,MN,55391,West Metro,44.9801,-93.5466,trailsoforono.com,Senior living,87,10000,Clear Channel Outdoor,Northbound 494 @ Hwy 55,"Plymouth, MN",4.7
+urbana-place,Urbana Place,5601 94th Avenue North,Brooklyn Park,MN,55443,North Metro,45.1246,-93.3527,urbanaplaceseniorliving.com,Senior living,82,10000,,,,
+valora-of-orono,Valora of Orono,2635 Kelley Parkway,Orono,MN,55356,West Metro,44.9899,-93.5904,valoraoforono.com,Senior living,77,10000,,,,
+valora-of-st-anthony,Valora of St. Anthony,2540 Kenzie Terrace,St. Anthony,MN,55418,North Metro,45.0143,-93.2233,valoraofstanthony.com,Senior living,87,10000,Clear Channel Outdoor,35W northbound at Stinson,"Minneapolis, MN",1.0
+woodbury,Woodbury,7012 Lake Road,Woodbury,MN,55125,East & South Metro,44.9071,-92.9631,woodburyseniorliving.com,Senior living,122,10000,Clear Channel Outdoor,Southbound 494 south of Century Ave. & Lake St.,"Maplewood, MN",1.1
+yorkshire-of-edina,Yorkshire of Edina,7141 York Avenue South,Edina,MN,55435,West Metro,44.8733,-93.3209,yorkshireofedina.com,Senior living,101,10000,Outfront Media US,Hwy 77 Northbound at Cargo Rd.,"Richfield, MN",3.7

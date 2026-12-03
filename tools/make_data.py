@@ -1,10 +1,13 @@
-"""Generate the Lifespark SAMPLE dataset (community names are real; every number is made up).
+"""Generate the Lifespark SAMPLE dataset (community names are real; the budget and every number are made up).
 
 Writes:
   assets/js/data.js   window.LS = {...}  (what the page reads)
   data/*.csv          the same data as plain CSV files for download
 
 Deterministic: same seed -> same numbers on every run.
+
+Sample setup: Jun 1 - Nov 30, 2026; all 52 communities advertising at an illustrative $10,000 a month each
+(not Lifespark's actual budget). Lifespark already advertises, so there is no before/after baseline.
 
 The shapes match what real data would look like:
   * ad platforms (Google Ads, Meta, billboard vendor): daily spend, impressions, clicks per community
@@ -17,20 +20,22 @@ from datetime import date, timedelta
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.abspath(os.path.join(HERE, '..'))
-rng = random.Random(int(os.environ.get('SEED', 11)))
+rng = random.Random(int(os.environ.get('SEED', 8)))
 
-START, ADS_START, END = date(2026, 1, 1), date(2026, 6, 1), date(2026, 11, 30)
+# Sample reporting window. Lifespark already advertises, so ads run every day of it (no before/after baseline).
+START, END = date(2026, 6, 1), date(2026, 11, 30)
+ADS_START = START
 DAYS = [START + timedelta(d) for d in range((END - START).days + 1)]
 N = len(DAYS)
 AI = (ADS_START - START).days          # index of the first ad day
 NA = N - AI                            # ad days
 
 # ---------------------------------------------------------------- budget (exact every calendar month)
-BUDGET_MONTH = 2500                    # per advertised community, every month
-SPLIT_BOARD = {'gs': 800, 'gp': 450, 'meta': 750, 'board': 500}
-SPLIT_NO_BOARD = {'gs': 1100, 'gp': 550, 'meta': 850}
+BUDGET_MONTH = 10000                   # illustrative sample budget per community, every month (not Lifespark's actual budget)
+SPLIT_BOARD = {'gs': 4000, 'gp': 2000, 'meta': 2500, 'board': 1500}
+SPLIT_NO_BOARD = {'gs': 4800, 'gp': 2200, 'meta': 3000}
 BOARD_MAX_MILES = 5.0                  # a community gets a billboard when one of our digital boards is this close
-PLAYS_DAY = 338                        # 8-second spot, 1 in 32 (every 256 seconds), 24 hours
+PLAYS_DAY = 900                        # 8-second spot, 1 in 12 (every 96 seconds), 24 hours
 
 REGIONS = [
     ('north', 'North Metro'), ('eastsouth', 'East & South Metro'), ('west', 'West Metro'),
@@ -49,7 +54,7 @@ REGION_OF = {
     'wi': ['Cardinal View Senior Living', 'Eagle Point', 'Hamilton House', 'Kettle Park', 'Reena Senior Living'],
 }
 # One community per region runs no ads: the comparison group.
-COMPARISON = ['Landmark of Fridley', 'Polar Ridge', 'Harrison Bay', 'Cedar Creek', 'Highland', 'Kettle Park']
+COMPARISON = []                        # every community advertises
 APARTMENTS_55 = ['Grand 35 Apartments', 'Platinum 55']
 METRO_PANEL = {'north', 'eastsouth', 'west', 'outer'}
 
@@ -64,8 +69,8 @@ DOW_SPEND = [1.06, 1.05, 1.05, 1.04, 1.00, 0.88, 0.92]
 SOURCES = ['gs', 'gp', 'meta', 'board', 'org', 'ref']
 SOURCE_NAME = {'gs': 'Google Ads · Search', 'gp': 'Google Ads · Performance Max', 'meta': 'Meta (Facebook & Instagram)',
                'board': 'Billboard', 'org': 'Website & organic search', 'ref': 'Referrals & walk-ins'}
-FUNNEL = {'gs': (.32, .26), 'gp': (.22, .20), 'meta': (.15, .19), 'board': (.34, .28), 'org': (.30, .30), 'ref': (.45, .38)}
-CANNIBAL = 0.12   # share of organic inquiries that click an ad instead once ads run (counted under the ad)
+FUNNEL = {'gs': (.28, .22), 'gp': (.20, .18), 'meta': (.13, .16), 'board': (.30, .24), 'org': (.30, .30), 'ref': (.45, .38)}
+DIMINISH = 0.55   # a bigger budget reaches less likely prospects: lead rate per click is lower than at small budgets
 
 
 def alloc(total, weights):
@@ -113,7 +118,7 @@ for name, addr, city, st, z, lat, lon, web in src['communities']:
     reg = region_by_name[name]
     apt = name in APARTMENTS_55
     units = rng.randint(150, 185) if apt else int(max(58, min(150, rng.gauss(98, 20))))
-    occ0 = rng.uniform(0.80, 0.91)
+    occ0 = rng.uniform(0.82, 0.93)
     c = {
         'id': slug(name), 'name': name, 'address': addr, 'city': city, 'state': st, 'zip': z, 'lat': lat, 'lon': lon, 'web': web,
         'region': reg, 'units': units, 'type': '55+ apartments' if apt else 'Senior living',
@@ -154,7 +159,7 @@ for c in COMMS:
             for i, cents in zip(idx, alloc(usd * 100, w)):
                 ads[k]['spend'][i] = cents
     for i in range(NA):
-        ramp = 0.82 if i < 14 else 1.0     # first two weeks: campaigns learning
+        ramp = 1.0
         g = ads['gs']; s = g['spend'][i] / 100
         clicks = s / (cpc * rng.uniform(0.9, 1.1)) * ramp
         g['clicks'][i] = int(round(clicks)); g['imps'][i] = int(round(clicks / rng.uniform(0.058, 0.074)))
@@ -188,19 +193,19 @@ for c in COMMS:
     for i in range(-WARM, N):            # start early so the pipeline is already full on Jan 1
         d = START + timedelta(i)
         season, dow = SEASON[d.month], DOW_INQ[d.weekday()]
-        live = c['ads'] is not None and i >= AI
+        live = c['ads'] is not None
         lam = {
-            'org': c['units'] * c['org_rate'] / 30.4 * season * dow * ((1 - CANNIBAL) if live else 1),
+            'org': c['units'] * c['org_rate'] / 30.4 * season * dow,
             'ref': c['units'] * c['ref_rate'] / 30.4 * season * dow,
         }
         if live:
-            a, j = c['ads'], i - AI
+            a, j = c['ads'], (i - AI) if i >= AI else (i % 7)   # before the window: same ad pace (already advertising)
             e = c['eff'] * c['sz']
-            lam['gs'] = a['gs']['clicks'][j] * 0.052 * e * season
-            lam['gp'] = a['gp']['clicks'][j] * 0.0100 * e * season
-            lam['meta'] = a['meta']['clicks'][j] * 0.0120 * e * season
+            lam['gs'] = a['gs']['clicks'][j] * 0.052 * DIMINISH * e * season
+            lam['gp'] = a['gp']['clicks'][j] * 0.0100 * DIMINISH * e * season
+            lam['meta'] = a['meta']['clicks'][j] * 0.0120 * DIMINISH * e * season
             if c['board']:
-                lam['board'] = 2.3 / 30.4 * e * dow
+                lam['board'] = 5.0 / 30.4 * e * dow
         for s, l in lam.items():
             for _ in range(poisson(l)):
                 if i >= 0:
@@ -216,8 +221,7 @@ for c in COMMS:
                             if 0 <= mi < N:
                                 events.append((mi, s))
         # move-outs run at the expected pre-ad move-in pace, so occupancy holds roughly flat without ads; move-ins need a free unit
-    exp_in = sum(c['units'] * c[r] * FUNNEL[s][0] * FUNNEL[s][1] for r, s in (('org_rate', 'org'), ('ref_rate', 'ref'))) / 30.4
-    out_lam = exp_in * rng.uniform(0.98, 1.03)
+    out_lam = len(events) / N * rng.uniform(0.97, 1.04)   # steady state: move-outs run at about the move-in pace
     plan = [0] * N
     for (y, m) in sorted({(d.year, d.month) for d in DAYS}):
         idx = [i for i, d in enumerate(DAYS) if d.month == m and d.weekday() < 6]
@@ -290,9 +294,9 @@ def wcsv(name, header, rows):
 
 RN = dict(REGIONS)
 wcsv('communities.csv', ['community_id', 'community', 'address', 'city', 'state', 'zip', 'region', 'latitude', 'longitude', 'website', 'type', 'units_sample',
-                         'group', 'monthly_ad_budget_usd', 'billboard_operator', 'billboard_location', 'billboard_city', 'billboard_miles_away'],
+                         'monthly_sample_ad_budget_usd', 'billboard_operator', 'billboard_location', 'billboard_city', 'billboard_miles_away'],
      [[c['id'], c['name'], c['address'], c['city'], c['state'], c['zip'], RN[c['region']], c['lat'], c['lon'], c['web'], c['type'], c['units'],
-       'Advertised' if c['group'] == 'ads' else 'Comparison (no ads)', BUDGET_MONTH if c['group'] == 'ads' else 0,
+       BUDGET_MONTH,
        (c['board'] or {}).get('operator', ''), (c['board'] or {}).get('where', ''), (c['board'] or {}).get('city', ''), (c['board'] or {}).get('miles', '')] for c in COMMS])
 CH = {'gs': 'google_search', 'gp': 'google_pmax', 'meta': 'meta', 'board': 'billboard'}
 rows = []
@@ -322,25 +326,14 @@ for c in COMMS:
 wcsv('occupancy_daily.csv', ['date', 'community_id', 'units', 'occupied_end_of_day', 'move_ins', 'move_outs'], rows)
 
 # ---------------------------------------------------------------- summary
-adv = [c for c in COMMS if c['group'] == 'ads']
-spend = sum(sum(a['spend']) for c in adv for a in c['ads'].values()) / 100
-ad_mi = sum(sum(c['funnel']['move'][s]) for c in adv for s in ('gs', 'gp', 'meta', 'board'))
-ad_inq = sum(sum(c['funnel']['inq'][s][AI:]) for c in adv for s in ('gs', 'gp', 'meta', 'board'))
-print(f"{len(COMMS)} communities · {len(adv)} advertised · {sum(1 for c in adv if c['board'])} with a billboard")
-print(f"spend ${spend:,.0f} · ad inquiries {ad_inq} · ad move-ins {ad_mi} · ${spend / max(1, ad_mi):,.0f} per ad move-in")
-for grp in ('ads', 'comparison'):
-    cs = [c for c in COMMS if c['group'] == grp]
-    u = sum(c['units'] for c in cs)
-    o0 = sum(c['occ_start'] for c in cs)
-    o1 = sum(c['occ_end'] for c in cs)
-    may = sum(c['occ_start'] + sum(c['funnel']['move'][s][i] for s in SOURCES for i in range(AI)) - sum(c['outs'][:AI]) for c in cs)
-    print(f"{grp}: occupancy Jan 1 {o0 / u:.1%} · May 31 {may / u:.1%} · Nov 30 {o1 / u:.1%}")
-chg = sorted((c['occ_end'] - (c['occ_start'] + sum(c['funnel']['move'][s][i] for s in SOURCES for i in range(AI)) - sum(c['outs'][:AI]))) / c['units'] for c in COMMS)
+spend = sum(sum(a['spend']) for c in COMMS for a in c['ads'].values()) / 100
+tot = lambda st, ks: sum(sum(c['funnel'][st][s]) for c in COMMS for s in ks)
+ADK = ('gs', 'gp', 'meta', 'board')
+print(f"{len(COMMS)} communities · {sum(1 for c in COMMS if c['board'])} with a billboard · spend ${spend:,.0f}")
+print(f"inquiries: paid ads {tot('inq', ADK)} of {tot('inq', SOURCES)} · tours {tot('tour', SOURCES)} · move-ins (all sources) {tot('move', SOURCES)}")
+u = sum(c['units'] for c in COMMS)
+print(f"occupancy Jun 1 {sum(c['occ_start'] for c in COMMS) / u:.1%} · Nov 30 {sum(c['occ_end'] for c in COMMS) / u:.1%}")
+chg = sorted((c['occ_end'] - c['occ_start']) / c['units'] for c in COMMS)
 print(f'occupancy change per community: min {chg[0]:+.1%} · median {chg[len(chg)//2]:+.1%} · max {chg[-1]:+.1%}')
-def mrate(cs, a, b):
-    u = sum(c['units'] for c in cs)
-    return sum(c['funnel']['move'][s][i] for c in cs for s in SOURCES for i in range(a, b)) / u * 100 / (b - a) * 30.44
-A = [c for c in COMMS if c['group'] == 'ads']; Cc = [c for c in COMMS if c['group'] == 'comparison']
-ra = mrate(A, AI, N) / mrate(A, 0, AI) - 1; rc = mrate(Cc, AI, N) / mrate(Cc, 0, AI) - 1
-print(f'move-ins vs Jan-May: advertised {ra:+.0%} · comparison {rc:+.0%}')
-print('data.js', os.path.getsize(os.path.join(SITE, 'assets', 'js', 'data.js')) // 1024, 'KB')
+mx = max(max(c['funnel'][st][s]) for c in COMMS for st in ('inq', 'tour', 'move') for s in SOURCES)
+print('largest daily count', mx, '· data.js', os.path.getsize(os.path.join(SITE, 'assets', 'js', 'data.js')) // 1024, 'KB')

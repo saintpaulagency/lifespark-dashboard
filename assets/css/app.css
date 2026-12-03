@@ -556,3 +556,25 @@ tr.sel-row th, tr.sel-row td { background: var(--card-2); }
 .slide .tbl.compact thead th, .sheet .tbl.compact thead th { white-space: normal; }
 .card .tbl.compact th, .card .tbl.compact td { padding: 9px 10px; }
 .card .tbl.compact tbody th { min-width: 0; }
+/* Dec 3: three headline numbers, paid vs total inquiries, occupancy as context, map metric switch */
+.kpi-split { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 4px; }
+.kpi-split .ks { display: flex; flex-direction: column; min-width: 0; }
+.kpi-split .ks + .ks { border-left: 1px solid var(--line); padding-left: 12px; }
+.ks-num { font-size: 36px; font-weight: 700; line-height: 1.15; letter-spacing: -.01em; color: var(--ink); }
+.ks-lab { font-size: 14.5px; font-weight: 600; color: var(--ink); margin-top: 2px; }
+.ks .delta { margin-top: 4px; }
+.ctx-line { margin: 12px 0 0; font-size: 15px; font-weight: 500; color: var(--ink-2); }
+.ctx-line b { color: var(--ink); }
+.map-seg { margin: 0 0 12px; flex-wrap: wrap; }
+.slide .ks-num { font-size: 40px; } .slide .ks-lab { font-size: 17px; }
+.sheet .ks-num { font-size: 24px; } .sheet .ks-lab { font-size: 12px; } .sheet .ctx-line { font-size: 12px; margin-top: 8px; }
+.sheet .kpi-split .ks + .ks { padding-left: 8px; }
+@media (max-width: 760px) {
+  .kpis.cols-3 { grid-template-columns: 1fr; }
+  .ks-num { font-size: 27px; }
+  .map-seg button { flex: 1 1 45%; }
+}
+.slide .kpis.cols-3, .sheet .kpis.cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.hb-sub { font-size: 13.5px; font-weight: 500; color: var(--ink-2); margin-top: 3px; }
+.sheet .hb-sub { font-size: 11px; }
+.tbl tbody th .cname .linkbtn, .tbl tbody th .cname b { white-space: nowrap; }
